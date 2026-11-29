@@ -1,0 +1,53 @@
+{
+  "name": "jdickinsons",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=--no-deprecation next dev -p 3103",
+    "build": "cross-env NODE_OPTIONS=--no-deprecation next build",
+    "start": "cross-env NODE_OPTIONS=--no-deprecation next start -p 3103",
+    "lint": "eslint",
+    "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
+    "generate:types": "cross-env NODE_OPTIONS=--no-deprecation payload generate:types",
+    "generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap",
+    "import:scrape": "python3 scripts/import/scrape.py",
+    "import:seed": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/import/seed.ts"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "^3.94.1",
+    "@payloadcms/live-preview-react": "^3.94.1",
+    "@payloadcms/next": "^3.94.1",
+    "@payloadcms/plugin-form-builder": "^3.94.1",
+    "@payloadcms/plugin-nested-docs": "^3.94.1",
+    "@payloadcms/plugin-redirects": "^3.94.1",
+    "@payloadcms/plugin-seo": "^3.94.1",
+    "@payloadcms/richtext-lexical": "^3.94.1",
+    "@payloadcms/storage-vercel-blob": "^3.94.1",
+    "@payloadcms/ui": "^3.94.1",
+    "@vercel/blob": "^2.3.1",
+    "cross-env": "^10.1.0",
+    "graphql": "^16.15.0",
+    "next": "^16.4.6",
+    "payload": "^3.94.1",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
+    "sharp": "^0.35.5",
+    "swiper": "^14.4.0",
+    "@fontsource/ibm-plex-sans": "^5.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.4.6",
+    "jsdom": "^31.0.1",
+    "sass": "^1.108.2",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "undici": "^8.13.1"
+  },
+  "type": "module"
+}
