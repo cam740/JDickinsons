@@ -94,7 +94,7 @@ export async function HomeHero({ block }: { block: BlockOf<'homeHero'> }) {
         {img ? (
           <Media resource={img} fill priority={i === 0} sizes="100vw" className="z-0 object-cover" />
         ) : null}
-        <div className={cn('absolute inset-0 z-10', compact ? 'bg-[#f0262d]/80' : 'bg-primary/90')} />
+        <div className={cn('absolute inset-0 z-10', compact ? 'bg-[#f0262d]/70' : 'bg-primary/90')} />
         <div className="container relative z-20 flex flex-col items-center justify-center">
           <div className="text-center xl:w-9/12">
             {s.eyebrow ? <p className="eyebrow">{s.eyebrow}</p> : null}

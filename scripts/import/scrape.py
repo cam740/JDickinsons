@@ -610,7 +610,7 @@ def p_reviews(sec: Tag):
     h = sec.find(['h2', 'h3'])
     reviews = []
     for bq in sec.select('blockquote'):
-        name = bq.find('p', class_='font-bold')
+        name = bq.find('p', class_='text-2xl')
         body = bq.find('p', class_='text-lg')
         t = text(body).strip('"“”').strip()
         reviews.append({'name': text(name), 'content': t, 'rating': 5})
@@ -781,7 +781,7 @@ def p_timeline(sec: Tag):
     left = cont.find('div', recursive=False)
     items = []
     for li in sec.select('ul.list-style-none > li'):
-        card = li.select_one('div.bg-tertiary')
+        card = li.select_one('div.rounded-lg')
         if card is None:
             continue
         h = card.find(['h3', 'h2', 'p'], class_=re.compile('text-'))
@@ -987,8 +987,28 @@ def page_layout(html_text: str, path: str) -> list:
                 warn(f'{path}: failed to parse .{".".join(sec.get("class", []))[:50]}: {e}')
                 continue
             if b:
-                blocks.append(b)
+                blocks.append(tidy(b, path))
     return blocks
+
+
+# required sub-fields per block array (rows without them are dropped)
+REQUIRED = {'areas': ('areas', 'name'), 'faq': ('items', 'question'), 'featureGrid': ('items', 'title'),
+            'productCards': ('cards', 'title'), 'servicesCarousel': ('cards', 'title'), 'imageLinks': ('items', 'title'),
+            'linkCards': ('cards', 'title'), 'usps': ('items', 'label'), 'timeline': ('items', 'title'),
+            'linkTiles': ('tiles', 'title'), 'downloads': ('items', 'label')}
+
+
+def tidy(b: dict, path: str) -> dict:
+    req = REQUIRED.get(b.get('blockType'))
+    if req and isinstance(b.get(req[0]), list):
+        before = len(b[req[0]])
+        b[req[0]] = [r for r in b[req[0]] if r.get(req[1])]
+        if len(b[req[0]]) != before:
+            warn(f'{path}: dropped {before - len(b[req[0]])} empty {b["blockType"]} row(s)')
+    if b.get('blockType') == 'productTabs':
+        for t in b.get('tabs', []):
+            t['items'] = [i for i in t.get('items', []) if i.get('title')]
+    return b
 
 
 # --------------------------------------------------------------------------- forms
@@ -1245,7 +1265,8 @@ def main():
             'path': path,
             'parentPath': path_of(parent['link']) if parent else None,
             'layout': layout,
-            'hideContactSection': 'footer-form bg-tertiary' not in h,
+            # the contact page has its own form, so the theme hid the global one there
+            'hideContactSection': 'footer-form bg-tertiary' not in h or any(b['blockType'] == 'contactSplit' for b in layout),
             'meta': yoast_meta(p),
         })
         print('page', path, len(layout))

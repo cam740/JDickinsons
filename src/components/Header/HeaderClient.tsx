@@ -145,10 +145,13 @@ export function HeaderClient(props: Props) {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  useEffect(() => {
+  // Close the mobile menu and search when navigating
+  const [lastPath, setLastPath] = useState(pathname)
+  if (lastPath !== pathname) {
+    setLastPath(pathname)
     setMobileOpen(false)
     setSearchOpen(false)
-  }, [pathname])
+  }
 
   const isCurrent = (item: NavItem) => {
     const h = href(item.url)

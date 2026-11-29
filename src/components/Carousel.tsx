@@ -20,6 +20,8 @@ type Props = {
   className?: string
   slideClassName?: string
   autoplay?: boolean
+  /** Arrows above (default, positioned by arrowsClassName) or below the slides */
+  arrowsBelow?: boolean
 }
 
 const breakpoints = {
@@ -38,12 +40,12 @@ export function Carousel({
   className,
   slideClassName,
   autoplay,
+  arrowsBelow,
 }: Props) {
   const ref = useRef<SwiperType | null>(null)
   const slides = Children.toArray(children)
-  return (
-    <div className={cn('relative', className)}>
-      {arrows && slides.length > 1 ? (
+  const arrowEl =
+    arrows && slides.length > 1 ? (
         <div className={cn('flex gap-2', arrowsClassName)}>
           <button type="button" aria-label="Previous" onClick={() => ref.current?.slidePrev()} className="transition-transform hover:-translate-x-1 hover:text-primary">
             <ArrowLeft className="h-8 w-8" />
@@ -52,14 +54,17 @@ export function Carousel({
             <ArrowRight className="h-8 w-8" />
           </button>
         </div>
-      ) : null}
+    ) : null
+  return (
+    <div className={cn('relative', className)}>
+      {arrowsBelow ? null : arrowEl}
       <Swiper
         modules={[Navigation, Pagination, Autoplay]}
         onSwiper={(s) => (ref.current = s)}
         breakpoints={breakpoints[variant]}
         pagination={pagination ? { type: pagination, clickable: true } : false}
         autoplay={autoplay ? { delay: 6000, disableOnInteraction: true } : false}
-        className={cn('!overflow-visible', variant === 'reviews' && 'reviews-swiper !pb-14', pagination === 'progressbar' && 'progress-swiper')}
+        className={cn(variant === 'reviews' ? 'reviews-swiper !pb-14' : '!overflow-visible', pagination === 'progressbar' && 'progress-swiper')}
       >
         {slides.map((s, i) => (
           <SwiperSlide key={i} className={cn('!h-auto', slideClassName)}>
@@ -67,6 +72,7 @@ export function Carousel({
           </SwiperSlide>
         ))}
       </Swiper>
+      {arrowsBelow ? arrowEl : null}
     </div>
   )
 }

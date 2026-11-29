@@ -7,7 +7,7 @@ import { FormRenderer } from '@/components/Form/FormRenderer'
 import { ArrowUpRight, Quote, Stars, VerifiedBadge } from '@/components/Icons'
 import { Media } from '@/components/Media'
 import { getGlobals, getPayloadClient } from '@/lib/payload'
-import { cn, media, mediaUrl } from '@/lib/utils'
+import { media, mediaUrl } from '@/lib/utils'
 import type { Form, Review } from '@/payload-types'
 
 import { Eyebrow } from './Sections'
@@ -94,7 +94,7 @@ export function ServicesCarousel({ block }: { block: BlockOf<'servicesCarousel'>
 export function ProductTabs({ block }: { block: BlockOf<'productTabs'> }) {
   const tabs = block.tabs || []
   const panels = tabs.map((t, ti) => (
-    <Carousel key={t.id || ti} arrowsClassName="order-last mt-10">
+    <Carousel key={t.id || ti} arrowsBelow arrowsClassName="mt-10" pagination={false}>
       {(t.items || []).map((it, i) => (
         <SmartLink
           key={it.id || i}

@@ -308,11 +308,11 @@
      "heading": "Reviews: Why Bolton customers choose us",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -675,21 +675,21 @@
      ],
      "items": [
       {
-       "title": "",
-       "year": null,
-       "text": null,
+       "title": "2025",
+       "year": "31st March",
+       "text": "Businesses with 10+ employees must comply.",
        "image": null
       },
       {
-       "title": "",
-       "year": null,
-       "text": null,
+       "title": "2026",
+       "year": "31st March",
+       "text": "Local authorities must provide household collections.",
        "image": null
       },
       {
-       "title": "",
-       "year": null,
-       "text": null,
+       "title": "2027",
+       "year": "31st March",
+       "text": "Small businesses (10 or fewer) must comply.",
        "image": null
       }
      ]
@@ -809,11 +809,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -1460,11 +1460,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -2280,11 +2280,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -3052,11 +3052,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -3824,11 +3824,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -4596,11 +4596,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -5368,11 +5368,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -6140,11 +6140,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -8132,7 +8132,7 @@
      "mapEmbedUrl": "https://maps.google.com/maps?q=J%20Dickinson%20%26%20Sons%2C%20Rivington%20View%20Business%20Park%2C%20Station%20Road%2C%20Blackrod%2C%20Bolton%20BL6%205BN&t=&z=14&ie=UTF8&iwloc=&output=embed"
     }
    ],
-   "hideContactSection": false,
+   "hideContactSection": true,
    "meta": {
     "title": "Contact | J Dickinson & Sons",
     "description": "Looking to hire a skip or bin that offers a seamless delivery and collection service? Look no further, contact J Dickinson & Sons to get your free quote.",
@@ -8556,39 +8556,54 @@
      ],
      "items": [
       {
-       "title": "",
-       "year": null,
-       "text": null,
-       "image": null
+       "title": "Beginnings",
+       "year": "1939",
+       "text": "Officially established in 1939 by founder John Dickinson, the original facilities consisted of horse and cart, providing general haulage and removal services to the people of Bolton and the surrounding area.",
+       "image": {
+        "$media": "https://www.jdickinson.co.uk/wp-content/uploads/2022/10/about-beginnings-edit.png",
+        "alt": "about beginnings edit"
+       }
       },
       {
-       "title": "",
-       "year": null,
-       "text": null,
-       "image": null
+       "title": "4 generations",
+       "year": "1980",
+       "text": "Now in its fourth generation of Dickinson’s, the company has grown from strength to strength over the years. J Dickinson & Sons is currently located in it’s 17 acre site which was purpose built in 2001.",
+       "image": {
+        "$media": "https://www.jdickinson.co.uk/wp-content/uploads/2022/10/about-generations-edit.png",
+        "alt": "about generations edit"
+       }
       },
       {
-       "title": "",
-       "year": null,
-       "text": null,
-       "image": null
+       "title": "New facilities",
+       "year": "2001",
+       "text": "J Dickinson & Sons is currently located in it’s 17 acre site which was purpose built in 2001.",
+       "image": {
+        "$media": "https://www.jdickinson.co.uk/wp-content/uploads/2022/10/76651505_1581945035280846_6753995540800733184_n.png",
+        "alt": "n"
+       }
       },
       {
-       "title": "",
-       "year": null,
-       "text": null,
-       "image": null
+       "title": "80th birthday",
+       "year": "2019",
+       "text": "Now based at the custom-built premises in Rivington View Business Park, J Dickinson & Sons operate a state of the art recycling facility. Headed up by James Dickinson. James being the 4th generation of the family to help run the business. We have just celebrated our 80th Birthday last year.",
+       "image": {
+        "$media": "https://www.jdickinson.co.uk/wp-content/uploads/2022/10/present.jpg",
+        "alt": "present"
+       }
       },
       {
-       "title": "",
-       "year": null,
-       "text": null,
-       "image": null
+       "title": "New plant",
+       "year": "2023",
+       "text": "In February our New £4.2 Million state of the art recycling plant started to operate at site. The new plant will allow the business to process and separate even more recyclable waste, all in our aim for 0% to landfill. The new plant has allowed us to increase staffing in a number of areas of the business, so the investment has not just been to help the business is has also helped within the community to create 16 new jobs.",
+       "image": {
+        "$media": "https://www.jdickinson.co.uk/wp-content/uploads/2023/03/facilities.jpg",
+        "alt": "facilities"
+       }
       },
       {
-       "title": "",
-       "year": null,
-       "text": null,
+       "title": "Celebrated 85 years in the waste management industry",
+       "year": "2024",
+       "text": "Purchased our first HVO powered skip wagon.",
        "image": null
       }
      ]
@@ -8913,11 +8928,11 @@
      "heading": "Reviews: Why Bolton customers choose us",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -9316,11 +9331,11 @@
      "heading": "Office waste disposal trusted across Greater Manchester",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -9559,11 +9574,11 @@
      "heading": "Retail waste disposal trusted across Greater Manchester",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -9789,11 +9804,11 @@
      "heading": "Restaurant waste disposal trusted across Greater Manchester",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -10779,11 +10794,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -11348,11 +11363,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -15116,10 +15131,10 @@
      "heading": "Skip hire in Lancashire trusted by hundreds of customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "a650a7d11f",
-      "16031f0acd",
-      "9a6d32a6d3"
+      "70cb0433ac",
+      "e5d97c7617",
+      "9be674a743",
+      "40272af8a7"
      ]
     },
     {
@@ -15691,10 +15706,10 @@
      "heading": "Skip hire in Horwich trusted by hundreds of customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "a650a7d11f",
-      "16031f0acd",
-      "9a6d32a6d3"
+      "70cb0433ac",
+      "e5d97c7617",
+      "9be674a743",
+      "40272af8a7"
      ]
     },
     {
@@ -16266,11 +16281,11 @@
      "heading": "Skip hire in Lowton trusted by hundreds of customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "a650a7d11f",
-      "16031f0acd",
-      "9a6d32a6d3"
+      "87025ff2f0",
+      "70cb0433ac",
+      "e5d97c7617",
+      "9be674a743",
+      "40272af8a7"
      ]
     },
     {
@@ -16842,11 +16857,11 @@
      "heading": "Skip hire in Leyland trusted by hundreds of customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "a650a7d11f",
-      "16031f0acd",
-      "9a6d32a6d3"
+      "87025ff2f0",
+      "70cb0433ac",
+      "e5d97c7617",
+      "9be674a743",
+      "40272af8a7"
      ]
     },
     {
@@ -17413,11 +17428,11 @@
      "heading": "Skip hire in Manchester trusted by hundreds of customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "a650a7d11f",
-      "16031f0acd",
-      "9a6d32a6d3"
+      "87025ff2f0",
+      "70cb0433ac",
+      "e5d97c7617",
+      "9be674a743",
+      "40272af8a7"
      ]
     },
     {
@@ -17984,11 +17999,11 @@
      "heading": "Skip hire in Ince trusted by hundreds of customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "a650a7d11f",
-      "16031f0acd",
-      "9a6d32a6d3"
+      "87025ff2f0",
+      "70cb0433ac",
+      "e5d97c7617",
+      "9be674a743",
+      "40272af8a7"
      ]
     },
     {
@@ -18652,11 +18667,11 @@
      "heading": "Skip hire Bury trusted by 100s of happy customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -19317,11 +19332,11 @@
      "heading": "Skip hire Burnley trusted by 100s of happy customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -19885,11 +19900,11 @@
      "heading": "Skip hire Leigh trusted by 100s of happy customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "a650a7d11f",
-      "16031f0acd",
-      "9a6d32a6d3"
+      "87025ff2f0",
+      "70cb0433ac",
+      "e5d97c7617",
+      "9be674a743",
+      "40272af8a7"
      ]
     },
     {
@@ -20597,11 +20612,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -21265,11 +21280,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -22082,11 +22097,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -22861,11 +22876,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -23702,11 +23717,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -24551,11 +24566,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -25362,11 +25377,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -26210,11 +26225,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -26981,11 +26996,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -27772,11 +27787,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -28539,11 +28554,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -29326,11 +29341,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -30117,11 +30132,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -30410,11 +30425,6 @@
        "name": "Fulwood",
        "text": null,
        "url": "/skip-hire/areas-we-cover/fulwood-skip-hire"
-      },
-      {
-       "name": "",
-       "text": null,
-       "url": null
       },
       {
        "name": "Belmont",
@@ -30898,11 +30908,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -31602,11 +31612,11 @@
      "heading": "Skip hire trusted by 100s across Chorley and Lancashire",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -32603,11 +32613,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -33469,11 +33479,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -34230,11 +34240,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -35017,11 +35027,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -35798,11 +35808,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -36567,11 +36577,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -37337,11 +37347,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -38133,11 +38143,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -39098,11 +39108,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -39308,10 +39318,6 @@
       {
        "question": "How long can I keep a hired skip in Whitefield for?",
        "answer_html": "<p>Domestic skips can be rented for up to 14 days. For longer or commercial projects, please call us to discuss extended options.</p>"
-      },
-      {
-       "question": "",
-       "answer_html": "<p>Skip permit costs vary by location. In town centres, it’s £61; elsewhere, it’s typically £55. We’ll handle the arrangements and include the permit fee in your quote for a worry-free experience.</p>"
       },
       {
        "question": "What can I put in a hired skip?",
@@ -39868,11 +39874,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -40635,11 +40641,11 @@
      "heading": "Loved by our customers",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -41661,11 +41667,11 @@
      "heading": "Skip hire trusted by 100s across Preston and Lancashire",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -54234,11 +54240,11 @@
      "heading": "Trusted by 100s for skip hire in Wigan and Greater Manchester",
      "showTrustLogo": true,
      "$reviews": [
-      "d485ac4228",
-      "2eb3fe2bdf",
-      "b8260d3d92",
-      "a650a7d11f",
-      "2919c02e12"
+      "70cb0433ac",
+      "87025ff2f0",
+      "d06705ad50",
+      "e5d97c7617",
+      "271fbc1bdd"
      ]
     },
     {
@@ -55048,11 +55054,11 @@
      "heading": "Reviews: Why Bolton customers choose us",
      "showTrustLogo": true,
      "$reviews": [
-      "2eb3fe2bdf",
-      "d485ac4228",
-      "2919c02e12",
-      "a650a7d11f",
-      "b8260d3d92"
+      "87025ff2f0",
+      "70cb0433ac",
+      "271fbc1bdd",
+      "e5d97c7617",
+      "d06705ad50"
      ]
     },
     {
@@ -60330,46 +60336,46 @@
  ],
  "reviews": [
   {
-   "name": "H",
+   "name": "Harold S",
    "content": "They supply 2 of our businesses with General Waste Bins plus Glass Recycling bins. Pleasure to deal with, flexible service, always collect same day on time every week. Rapid response when needed and even carried out additional emergency collections on request. Highly recommended.",
    "rating": 5,
-   "key": "2eb3fe2bdf"
+   "key": "87025ff2f0"
   },
   {
-   "name": "C",
+   "name": "Chris B",
    "content": "Perfect service! Price and speed to drop the skip was the best I found. Lucy was superb to deal with and communicated at every stage. Payment and booking was easy and the collection happened exactly as promised! I would highly recommend these guys for Skip hire!!!",
    "rating": 5,
-   "key": "d485ac4228"
+   "key": "70cb0433ac"
   },
   {
-   "name": "S",
+   "name": "Shaun R",
    "content": "They supply 2 of our businesses with General Waste Bins plus Glass Recycling bins. Pleasure to deal with, flexible service, always collect same day on time every week. Rapid response when needed and even carried out additional emergency collections on request. Highly recommended.",
    "rating": 5,
-   "key": "2919c02e12"
+   "key": "271fbc1bdd"
   },
   {
-   "name": "K",
+   "name": "Kathy Y",
    "content": "We receive fantastic service from these guys, very competitively priced & extremely reliable. They have never let us down. Nicola is always on hand if we have any queries & looks after our account perfectly.",
    "rating": 5,
-   "key": "a650a7d11f"
+   "key": "e5d97c7617"
   },
   {
-   "name": "K",
+   "name": "Kathryn A",
    "content": "Thank you for your wonderful customer service and your top class collection service. Since moving to your Company my life has become so much easier. You do exactly what you said you would and that’s refreshing",
    "rating": 5,
-   "key": "b8260d3d92"
+   "key": "d06705ad50"
   },
   {
-   "name": "D",
+   "name": "Dave H",
    "content": "The order & delivery process was really quick and efficient. Both drivers were amazing too - very polite and helpful. Great service.",
    "rating": 5,
-   "key": "16031f0acd"
+   "key": "9be674a743"
   },
   {
-   "name": "M",
+   "name": "Marcus Y",
    "content": "I cannot recommend J Dickinson & Sons enough, amazing customer service from start to finish.",
    "rating": 5,
-   "key": "9a6d32a6d3"
+   "key": "40272af8a7"
   }
  ],
  "forms": {

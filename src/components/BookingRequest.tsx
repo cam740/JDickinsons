@@ -1,7 +1,7 @@
 'use client'
 
 import { useSearchParams } from 'next/navigation'
-import { useMemo, useState } from 'react'
+import { useState } from 'react'
 
 import type { Form } from '@/payload-types'
 import { cn, formatPrice } from '@/lib/utils'
@@ -67,17 +67,14 @@ export function BookingRequest({ products, wasteTypes, form, labels }: Props) {
   const chosenExtras = extraItems.filter((e) => extras.includes(e.id))
   const total = [skip, permit, ...chosenExtras].reduce((sum, p) => sum + (p?.price || 0), 0)
 
-  const extraData = useMemo(
-    () => ({
-      postcode,
-      waste_type: waste,
-      skip: skip?.title || '',
-      permit: permit?.title || 'None',
-      extras: chosenExtras.map((e) => e.title).join(', ') || 'None',
-      estimated_total: formatPrice(total) || '',
-    }),
-    [postcode, waste, skip, permit, chosenExtras, total],
-  )
+  const extraData = {
+    postcode,
+    waste_type: waste,
+    skip: skip?.title || '',
+    permit: permit?.title || 'None',
+    extras: chosenExtras.map((e) => e.title).join(', ') || 'None',
+    estimated_total: formatPrice(total) || '',
+  }
 
   return (
     <div className="lg:flex lg:gap-12">
